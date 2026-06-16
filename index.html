@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bentch — Support</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #faf9f7;
+      --ink: #1c1b19;
+      --ink-soft: #4a4742;
+      --muted: #8c897f;
+      --accent: #7b6b52;
+      --border: #e8e4dc;
+      --card: #ffffff;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1a1917;
+        --ink: #f0ece4;
+        --ink-soft: #c8c2b4;
+        --muted: #7a766c;
+        --accent: #c4a97a;
+        --border: #2e2c28;
+        --card: #24221f;
+      }
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 28px 24px;
+      text-align: center;
+    }
+
+    .logo-hebrew {
+      font-size: 2.2rem;
+      letter-spacing: 0.02em;
+      color: var(--accent);
+      direction: rtl;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    header h1 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    header p {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 40px 24px 64px;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+
+    section h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+
+    section p {
+      color: var(--ink-soft);
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+    }
+
+    section p:last-child { margin-bottom: 0; }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+
+    .faq-item { margin-bottom: 20px; }
+    .faq-item:last-child { margin-bottom: 0; }
+
+    .faq-item h3 {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .faq-item p {
+      margin-bottom: 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px 24px 40px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    footer a { color: var(--muted); }
+  </style>
+</head>
+<body>
+
+<header>
+  <span class="logo-hebrew">בֶּנְטְשׁ</span>
+  <h1>Bentch</h1>
+  <p>Grace After Meals, one line at a time</p>
+</header>
+
+<main>
+
+  <section>
+    <h2>Get in touch</h2>
+    <p>
+      Questions, feedback, or something not working as expected?
+      Email us at <a href="mailto:lskop99@gmail.com">lskop99@gmail.com</a> — we read every message.
+    </p>
+  </section>
+
+  <section>
+    <h2>Frequently asked questions</h2>
+
+    <div class="faq-item">
+      <h3>Which nusach does the app use?</h3>
+      <p>Ashkenaz weekday, sourced from the public-domain Metsudah linear Siddur (via Sefaria, CC-BY). Sephardic and other nusachot are not yet supported.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>How does the app know what today is?</h3>
+      <p>It reads the Hebrew date from your device's system calendar — no internet required. You can also step to any other date manually, or jump to Next Shabbos / Next Yom Tov.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>What inserts does the app include?</h3>
+      <p>Retzei (Shabbat), Ya'aleh V'Yavo (Rosh Chodesh and all Yom Tov days), and Al HaNissim (Chanukah and Purim). All are woven into their correct positions automatically.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Does the app work in Israel?</h3>
+      <p>Yes. There is an Israel / Diaspora toggle in Settings that affects which days are Yom Tov and adjusts the Ya'aleh V'Yavo wording accordingly.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>What is Flow mode?</h3>
+      <p>Flow mode presents the bentching one phrase at a time — large Hebrew, revealed word by word at your chosen pace. You can tap to advance manually or let it carry you through automatically.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Does the app work offline?</h3>
+      <p>Fully. All text is bundled with the app — no network connection is ever needed.</p>
+    </div>
+
+    <div class="faq-item">
+      <h3>Is this a halachic authority?</h3>
+      <p>No. The app is a reading aid. For practical halachic questions — especially whether a forgotten insert requires repeating — follow your own siddur and ask a rabbi.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Privacy</h2>
+    <p>Bentch does not collect, store, or transmit any personal data. No analytics, no accounts, no third-party SDKs.</p>
+    <p><a href="privacy.html">Read the full Privacy Policy →</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 Bentch &nbsp;·&nbsp; <a href="privacy.html">Privacy Policy</a></p>
+</footer>
+
+</body>
+</html>
